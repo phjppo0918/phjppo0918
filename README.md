@@ -4,9 +4,10 @@
 [![Apache Camel](https://img.shields.io/badge/Apache%20Camel-E97826?style=flat-square&logo=apache&logoColor=white)](https://github.com/apache/camel)
 [![Hibernate Reactive](https://img.shields.io/badge/Hibernate%20Reactive-59666C?style=flat-square&logo=hibernate&logoColor=white)](https://github.com/hibernate/hibernate-reactive)
 [![Apache ActiveMQ Artemis](https://img.shields.io/badge/ActiveMQ%20Artemis-D22128?style=flat-square&logo=apache&logoColor=white)](https://github.com/apache/artemis)
+[![Apache Amoro](https://img.shields.io/badge/Apache%20Amoro-2F5D9E?style=flat-square&logo=apache&logoColor=white)](https://github.com/apache/amoro)
 
-**20 merged pull requests across 4 projects** (Ktor 6 · Apache Camel 11 · Hibernate Reactive 2 · ActiveMQ Artemis 1)  
-**4개 프로젝트에서 PR 20개 머지**
+**21 merged pull requests across 5 projects** (Ktor 6 · Apache Camel 11 · Hibernate Reactive 2 · ActiveMQ Artemis 1 · Apache Amoro 1)  
+**5개 프로젝트에서 PR 21개 머지**
 
 ### ✨ Highlights · 주요 기여
 
@@ -75,3 +76,8 @@
 | PR | Description | 설명 |
 |---|---|---|
 | [#7052](https://github.com/apache/artemis/pull/7052) | ARTEMIS-6433: Fix the MQTT 5 `PUBLISH` remaining length calculation | MQTT 5 `PUBLISH` 패킷의 길이(remaining length) 계산 오류 수정 |
+
+#### [Apache Amoro](https://github.com/apache/amoro)
+| PR | Description | 설명 |
+|---|---|---|
+| [#4614](https://github.com/apache/amoro/pull/4614) | AMORO-4413: Accept bracketed IPv6 endpoints (`[::1]:9092`) in connection validation | 연결 검증에서 대괄호 IPv6 엔드포인트(`[::1]:9092`)를 포트 오류 없이 처리 |
